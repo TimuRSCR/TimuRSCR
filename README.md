@@ -1,16 +1,14 @@
-## Hi there 👋
+# Merhaba, ben Timur SEÇER 👋
 
-<!--
-**TimuRSCR/TimuRSCR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Eğitim ve günlük iş akışlarını kolaylaştıran, gizlilik odaklı ve sıfır bağımlılıklı tarayıcı araçları geliştiriyorum.
 
-Here are some ideas to get you started:
+## 🚀 Öne Çıkan Proje
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📸 [eOkul — e-Okul ve Vesikalık Toplu Fotoğraf Düzenleyici](https://github.com/TimuRSCR/eOkul)
+- **Canlı Uygulama:** [timurscr.github.io/eOkul](https://timurscr.github.io/eOkul/)
+- **%100 Çevrimdışı & KVKK Uyumlu:** Tüm boyutlandırma, kadrajlama, 90° döndürme, akıllı KB optimizasyonu ve sınıf klasörlü Web Worker PKZIP paketleme işlemleri yalnızca kullanıcının tarayıcısında çalışır.
+- **Teknolojiler:** Saf HTML5, CSS3, Vanilla JavaScript, HTML5 Canvas, Web Workers.
+
+## 📫 İletişim
+
+- **GitHub:** [@TimuRSCR](https://github.com/TimuRSCR)
